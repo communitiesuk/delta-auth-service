@@ -30,7 +30,7 @@ jobs:
           ssh-key: ${{ secrets.REPO_WRITE_DEPLOY_KEY }}
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           role-to-assume: arn:aws:iam::468442790030:role/github-actions-delta-auth-ci
           aws-region: ${{ env.AWS_REGION }}
