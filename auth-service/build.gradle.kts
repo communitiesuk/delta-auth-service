@@ -103,7 +103,7 @@ dependencies {
     implementation("io.opentelemetry.instrumentation:opentelemetry-ktor-3.0")
     implementation("io.opentelemetry.instrumentation:opentelemetry-jdbc")
 
-    implementation("io.opentelemetry.contrib:opentelemetry-aws-xray-propagator:1.62.1-alpha")
+    implementation("io.opentelemetry.contrib:opentelemetry-aws-xray-propagator:1.63.0-alpha")
     implementation("io.opentelemetry.contrib:opentelemetry-aws-xray:1.62.1")
 
 }
