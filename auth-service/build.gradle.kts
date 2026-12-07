@@ -1,5 +1,5 @@
 val ktorVersion = "3.6.2"
-val kotlinVersion = "2.4.21"
+val kotlinVersion = "2.5.0"
 val flywayVersion = "13.13.0"
 val openSamlVersion = "5.2.3"
 
