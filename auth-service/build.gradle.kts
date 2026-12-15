@@ -1,12 +1,12 @@
 val ktorVersion = "3.6.2"
-val kotlinVersion = "2.4.21"
+val kotlinVersion = "2.5.0"
 val flywayVersion = "13.13.0"
-val openSamlVersion = "5.2.3"
+val openSamlVersion = "5.3.0"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("io.ktor.plugin") version "3.6.2"
-    id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21"
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
 }
 
 group = "uk.gov.communities.delta.auth"
@@ -103,8 +103,8 @@ dependencies {
     implementation("io.opentelemetry.instrumentation:opentelemetry-ktor-3.0")
     implementation("io.opentelemetry.instrumentation:opentelemetry-jdbc")
 
-    implementation("io.opentelemetry.contrib:opentelemetry-aws-xray-propagator:1.62.1-alpha")
-    implementation("io.opentelemetry.contrib:opentelemetry-aws-xray:1.62.1")
+    implementation("io.opentelemetry.contrib:opentelemetry-aws-xray-propagator:1.63.0-alpha")
+    implementation("io.opentelemetry.contrib:opentelemetry-aws-xray:1.63.0")
 
 }
 
