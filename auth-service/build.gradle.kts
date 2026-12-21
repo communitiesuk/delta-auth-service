@@ -1,6 +1,6 @@
 val ktorVersion = "3.6.2"
 val kotlinVersion = "2.5.0"
-val flywayVersion = "13.13.0"
+val flywayVersion = "13.15.0"
 val openSamlVersion = "5.3.0"
 
 plugins {
