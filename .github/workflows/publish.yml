@@ -17,7 +17,7 @@ jobs:
     environment: publish
     env:
       AWS_REGION: "eu-west-1"
-      VERSION: "30.3"
+      VERSION: "30.4"
       REPOSITORY: "delta-auth-service"
       ECR_PATH: "468442790030.dkr.ecr.eu-west-1.amazonaws.com"
     outputs:
@@ -30,7 +30,7 @@ jobs:
           ssh-key: ${{ secrets.REPO_WRITE_DEPLOY_KEY }}
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.2
+        uses: aws-actions/configure-aws-credentials@v6.3.3
         with:
           role-to-assume: arn:aws:iam::468442790030:role/github-actions-delta-auth-ci
           aws-region: ${{ env.AWS_REGION }}
