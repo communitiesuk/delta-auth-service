@@ -1,11 +1,11 @@
-val ktorVersion = "3.6.2"
+val ktorVersion = "3.6.3"
 val kotlinVersion = "2.5.0"
-val flywayVersion = "13.13.0"
+val flywayVersion = "13.15.0"
 val openSamlVersion = "5.3.0"
 
 plugins {
     kotlin("jvm") version "2.5.0"
-    id("io.ktor.plugin") version "3.6.2"
+    id("io.ktor.plugin") version "3.6.3"
     id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
 }
 
@@ -65,13 +65,13 @@ dependencies {
 
     // Metrics
     implementation("io.ktor:ktor-server-metrics-micrometer:$ktorVersion")
-    implementation("io.micrometer:micrometer-registry-cloudwatch2:1.17.2")
+    implementation("io.micrometer:micrometer-registry-cloudwatch2:1.17.4")
 
     // Emails
     implementation("com.sun.mail:jakarta.mail:2.0.2")
 
     // Logging
-    implementation("ch.qos.logback:logback-classic:1.6.6")
+    implementation("ch.qos.logback:logback-classic:1.6.10")
     implementation("net.logstash.logback:logstash-logback-encoder:9.0") // Structured log encoder
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-slf4j:1.11.0")
 
@@ -81,7 +81,7 @@ dependencies {
     implementation("org.opensaml:opensaml-saml-impl:$openSamlVersion")
 
     // Database
-    implementation("org.postgresql:postgresql:42.7.14")
+    implementation("org.postgresql:postgresql:42.7.15")
     implementation("com.zaxxer:HikariCP:7.1.0") // Connection pool
     implementation("org.flywaydb:flyway-core:$flywayVersion") // Migrations
     implementation("org.flywaydb:flyway-database-postgresql:$flywayVersion") // Migrations
@@ -89,7 +89,7 @@ dependencies {
     testImplementation("io.ktor:ktor-server-test-host-jvm:$ktorVersion")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit:$kotlinVersion")
     testImplementation("io.ktor:ktor-client-mock:$ktorVersion")
-    testImplementation("io.mockk:mockk:1.14.11")
+    testImplementation("io.mockk:mockk:1.14.13")
 
     // Tracing - sending traces to AWS X-Ray via OpenTelemetry
     api(platform("io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom-alpha:2.34.0-alpha"))

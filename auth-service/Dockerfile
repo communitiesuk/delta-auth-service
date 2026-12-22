@@ -14,7 +14,7 @@ COPY src src
 RUN ./gradlew buildFatJar
 
 # Amazon Corretto 21.0.13.1.2
-FROM amazoncorretto:21-al2023-headless@sha256:71b005271e4df1a2fb44f6d261bad4318e66aff82ea7541b4d2968a9a31357d7
+FROM amazoncorretto:21-al2023-headless@sha256:51b9de15f321a9b54c5f1726db26139a244ab724a304b8c58ee0b5ca50be9611
 WORKDIR /app
 
 RUN dnf install -y \
